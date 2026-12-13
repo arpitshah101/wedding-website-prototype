@@ -1,0 +1,34 @@
+---
+import MainLayout from '@/layouts/MainLayout.astro';
+import IndianInvitationCard from '@components/sections/wedding/IndianInvitationCard.astro';
+---
+
+{
+  /*
+  Standalone invitation page: just the invitation, styled like the
+  main (hero) section of the home page — same flat #FFF9EF
+  background the hero actually renders (see note in component),
+  no navbar (hideNavbar), no RSVP / booking links.
+  To personalise, pass the real Gujarati names to IndianInvitationCard, e.g.
+  <IndianInvitationCard groomName="…" groomFather="…" groomMother="…"
+                        brideName="…" brideFather="…" brideMother="…" />
+*/
+}
+<MainLayout title="શુભ લગ્ન નિમંત્રણ" lang="gu" hideNavbar={true}>
+  <div class="relative z-10" style="background-color: #FFF9EF;">
+    <IndianInvitationCard
+      groomName="અર્પિત"
+      groomFather="પંકજકુમાર"
+      groomMother="અંજનાબેન શાહ"
+      brideName="રુશિતા"
+      brideFather="ભાવિન"
+      brideMother="રેખા અમીન"
+    />
+  </div>
+</MainLayout>
+
+<style is:global>
+  body {
+    background-color: #fff9ef !important;
+  }
+</style>

@@ -1,0 +1,30 @@
+---
+import MainLayout from '@/layouts/MainLayout.astro';
+import EnglishInvitationCard from '@components/sections/wedding/EnglishInvitationCard.astro';
+---
+
+{
+  /*
+  English version of the standalone invitation page (/invite):
+  same style, location, dates and watercolor, text in English.
+  No navbar (hideNavbar), no RSVP / booking links.
+*/
+}
+<MainLayout title="Wedding Invitation" lang="en" hideNavbar={true}>
+  <div class="relative z-10" style="background-color: #FFF9EF;">
+    <EnglishInvitationCard
+      groomName="Arpit"
+      groomFather="Mr. Pankajkumar"
+      groomMother="Mrs. Anjnaben Shah"
+      brideName="Rushita"
+      brideFather="Mr. Bhavin"
+      brideMother="Mrs. Rekha Amin"
+    />
+  </div>
+</MainLayout>
+
+<style is:global>
+  body {
+    background-color: #fff9ef !important;
+  }
+</style>
